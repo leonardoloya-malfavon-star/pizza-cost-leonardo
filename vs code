@@ -1,0 +1,25 @@
+# Unit3-09: Pizza Cost
+# Author: Leonardo Loya-Malfavon
+# Description: This program asks the user for the diameter of a pizza,
+#              then calculates and displays the subtotal and total cost with HST.
+ 
+points = 3
+ 
+# Constants
+LABOUR_COST = 0.75    # cost per pizza for labour
+RENT_COST = 1.00      # cost per pizza for rent
+MATERIAL_COST = 0.50  # cost per diameter inch for materials
+HST = 0.13            # tax rate
+ 
+# Get user input
+diameter = float(input("What is the diameter of the pizza (inches)? "))
+ 
+# Calculate costs
+subtotal = LABOUR_COST + RENT_COST + (MATERIAL_COST * diameter)
+tax = subtotal * HST
+total = subtotal + tax
+ 
+# Display results
+print("Subtotal: $" + str(round(subtotal, 2)))
+print("Total (with HST): $" + str(round(total, 2)))
+ 
